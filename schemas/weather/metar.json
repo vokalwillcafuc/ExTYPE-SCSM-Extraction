@@ -1,0 +1,32 @@
+{
+  "contract_id": "weather_metar",
+  "message_family": "METAR",
+  "admissible_top_level_fields": [
+    "cloud",
+    "observation_time",
+    "qnh",
+    "remark",
+    "station",
+    "temperature_dewpoint",
+    "trend",
+    "variable_wind",
+    "visibility",
+    "weather",
+    "wind"
+  ],
+  "required_top_level_fields": [
+    "cloud",
+    "observation_time",
+    "qnh",
+    "remark",
+    "station",
+    "temperature_dewpoint",
+    "trend",
+    "variable_wind",
+    "visibility",
+    "weather",
+    "wind"
+  ],
+  "evidence_support_policy": "Values should be grounded in the raw meteorological message or deterministic parser output.",
+  "notes": "Auxiliary cross-message schema for METAR/SPECI/TAF/SIGMET case studies."
+}

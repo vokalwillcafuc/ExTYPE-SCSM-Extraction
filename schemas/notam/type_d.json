@@ -1,0 +1,31 @@
+{
+  "contract_id": "notam_type_d",
+  "message_family": "NOTAM",
+  "type": "Type-D",
+  "academic_name": "Airspace and route restrictions",
+  "admissible_top_level_fields": [
+    "airspace_activity",
+    "altitude_limit",
+    "geographical_area",
+    "reference",
+    "route_impact",
+    "time_activity"
+  ],
+  "required_top_level_fields": [
+    "airspace_activity",
+    "altitude_limit",
+    "geographical_area",
+    "reference",
+    "route_impact",
+    "time_activity"
+  ],
+  "nullability_policy": "Optional fields may be null only when evidence is absent or the contract permits explicit missingness.",
+  "evidence_support_policy": "Non-null values must be supported by the evidence segment or deterministic normalization dictionaries.",
+  "repair_policy": [
+    "remove_inadmissible_fields",
+    "nullify_unsupported_optional_values",
+    "normalize_deterministic_variants",
+    "reject_missing_required_fields"
+  ],
+  "notes": "This lightweight contract is provided for released-sample validation and reproducibility checks. Full paper experiments used the complete expert-reviewed contract registry."
+}

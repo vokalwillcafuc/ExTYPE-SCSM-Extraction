@@ -1,0 +1,60 @@
+{
+  "released_files": [
+    {
+      "file": "data/released/aviation_weather_public_eval_4000.jsonl",
+      "records": 4000,
+      "sha256": "fad26cbae32f5732b03f6d8222c9d2981e9a96a326d62c3cfcb35cd289f216bd",
+      "errors": [],
+      "error_count": 0
+    },
+    {
+      "file": "data/released/notam_partial_3500.jsonl",
+      "records": 3500,
+      "sha256": "2d86a98c1656f5ebbb06951d24eec5518d1edab90c3b8f202b4854adb0dce1b7",
+      "errors": [],
+      "error_count": 0
+    },
+    {
+      "file": "data/released/notam_test.jsonl",
+      "records": 700,
+      "sha256": "91bf645468fbe9059d307ced7b3b4fc344826994d7796f6acc9df7c544afb6d6",
+      "errors": [],
+      "error_count": 0
+    },
+    {
+      "file": "data/released/notam_train.jsonl",
+      "records": 2100,
+      "sha256": "0c88b7df72347d72985b1c78ee5a714c210e7199717dcc8d5b29c679451c7fe9",
+      "errors": [],
+      "error_count": 0
+    },
+    {
+      "file": "data/released/notam_val.jsonl",
+      "records": 700,
+      "sha256": "4048e56cc250b01936e922a66ab3940f60090f5c44ff9e071d71c7942307d81e",
+      "errors": [],
+      "error_count": 0
+    },
+    {
+      "file": "data/released/weather_test.jsonl",
+      "records": 800,
+      "sha256": "91b2b6e9344d12dee461f40092b1e01a8c20aaf19a728108fa85d995c643a6ed",
+      "errors": [],
+      "error_count": 0
+    },
+    {
+      "file": "data/released/weather_train.jsonl",
+      "records": 2400,
+      "sha256": "e71d1175c3823489794dbb2857c91432335d38aa6884e3e3933787f84fec31c1",
+      "errors": [],
+      "error_count": 0
+    },
+    {
+      "file": "data/released/weather_val.jsonl",
+      "records": 800,
+      "sha256": "de7521584e786623c4f37ab176d0730e9b07432af783f4ab303a29d037afa6e8",
+      "errors": [],
+      "error_count": 0
+    }
+  ]
+}

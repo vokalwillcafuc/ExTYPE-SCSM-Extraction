@@ -1,0 +1,28 @@
+{
+  "contract_id": "weather_taf",
+  "message_family": "TAF",
+  "admissible_top_level_fields": [
+    "change_groups",
+    "initial_cloud",
+    "initial_visibility",
+    "initial_wind",
+    "issue_time",
+    "remark",
+    "station",
+    "temperature_forecast",
+    "valid_period"
+  ],
+  "required_top_level_fields": [
+    "change_groups",
+    "initial_cloud",
+    "initial_visibility",
+    "initial_wind",
+    "issue_time",
+    "remark",
+    "station",
+    "temperature_forecast",
+    "valid_period"
+  ],
+  "evidence_support_policy": "Values should be grounded in the raw meteorological message or deterministic parser output.",
+  "notes": "Auxiliary cross-message schema for METAR/SPECI/TAF/SIGMET case studies."
+}

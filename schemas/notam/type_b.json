@@ -1,0 +1,21 @@
+{
+  "contract_id": "notam_type_b",
+  "message_family": "NOTAM",
+  "type": "Type-B",
+  "academic_name": "Maneuvering area constraints for taxiway, apron, stand, and ground movement",
+  "admissible_top_level_fields": [
+    "apron",
+    "ground_work",
+    "taxiway"
+  ],
+  "required_top_level_fields": [],
+  "nullability_policy": "Optional fields may be null only when evidence is absent or the contract permits explicit missingness.",
+  "evidence_support_policy": "Non-null values must be supported by the evidence segment or deterministic normalization dictionaries.",
+  "repair_policy": [
+    "remove_inadmissible_fields",
+    "nullify_unsupported_optional_values",
+    "normalize_deterministic_variants",
+    "reject_missing_required_fields"
+  ],
+  "notes": "This lightweight contract is provided for released-sample validation and reproducibility checks. Full paper experiments used the complete expert-reviewed contract registry."
+}

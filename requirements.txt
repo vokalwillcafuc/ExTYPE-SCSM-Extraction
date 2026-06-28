@@ -1,0 +1,11 @@
+# Minimal runtime for released validation/evaluation scripts.
+# The provided scripts use only the Python standard library.
+
+# Optional packages for local experimentation can be installed separately:
+# torch
+# transformers
+# peft
+# accelerate
+# bitsandbytes
+# scikit-learn
+# tqdm

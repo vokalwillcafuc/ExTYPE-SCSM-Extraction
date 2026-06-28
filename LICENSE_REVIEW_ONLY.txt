@@ -1,0 +1,3 @@
+Review-only supplementary material.
+
+Before public release, replace this file with an appropriate open-source license for code and a separate data license/terms file for released samples. Do not assign an open data license to files unless the underlying data-use permissions allow redistribution.

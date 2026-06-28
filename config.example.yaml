@@ -1,0 +1,7 @@
+# Example configuration. Copy to config.yaml for local runs.
+# Do not commit config.yaml if it contains local paths or API keys.
+
+schema_dir: schemas
+output_dir: outputs
+notam_demo_file: examples/notam_demo.jsonl
+weather_demo_file: examples/weather_demo.jsonl

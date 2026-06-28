@@ -1,0 +1,41 @@
+{
+  "contract_id": "notam_type_g",
+  "message_family": "NOTAM",
+  "type": "Type-G",
+  "academic_name": "Operational advisories",
+  "admissible_top_level_fields": [
+    "altitude_range",
+    "contact_info",
+    "event_type",
+    "facility_name",
+    "facility_status",
+    "location_description",
+    "operating_hours",
+    "operational_impact",
+    "reference_doc",
+    "service_type",
+    "time_schedule"
+  ],
+  "required_top_level_fields": [
+    "altitude_range",
+    "contact_info",
+    "event_type",
+    "facility_name",
+    "facility_status",
+    "location_description",
+    "operating_hours",
+    "operational_impact",
+    "reference_doc",
+    "service_type",
+    "time_schedule"
+  ],
+  "nullability_policy": "Optional fields may be null only when evidence is absent or the contract permits explicit missingness.",
+  "evidence_support_policy": "Non-null values must be supported by the evidence segment or deterministic normalization dictionaries.",
+  "repair_policy": [
+    "remove_inadmissible_fields",
+    "nullify_unsupported_optional_values",
+    "normalize_deterministic_variants",
+    "reject_missing_required_fields"
+  ],
+  "notes": "This lightweight contract is provided for released-sample validation and reproducibility checks. Full paper experiments used the complete expert-reviewed contract registry."
+}
